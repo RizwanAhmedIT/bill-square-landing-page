@@ -1,5 +1,5 @@
-<section class="testimonials">
-  <div class="testimonials-container">
+<section class="testimonials section">
+  <div class="container testimonials-container">
     <h2>What Our Customers Say</h2>
     <div class="testimonials-grid">
       
@@ -103,39 +103,34 @@
 </section>
 
 <style>
-  .testimonials {
-    display: flex;
-    justify-content: center;
-    padding: 4rem 2rem;
-  }
+  .testimonials { display: block; }
 
   .testimonials-container {
     width: 100%;
     max-width: 1200px;
     text-align: center;
-    font-family: system-ui, sans-serif;
   }
 
   .testimonials h2 {
-    font-size: 3rem;
-    font-weight: 600;
-    margin-bottom: 3rem;
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
   }
 
   .testimonials-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 2rem;
+    gap: 1.6rem;
   }
 
   .testimonial-card {
     background: var(--card-bg);
-    padding: 2rem;
-    border-radius: 20px;
+    padding: 1.25rem;
+    border-radius: 14px;
     box-shadow: var(--shadow);
     position: relative;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    border: #1e293b solid 1px;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+    border: 1px solid var(--border);
   }
 
   /* .testimonial-card:hover {
@@ -144,11 +139,11 @@
   } */
 
   .testimonial-card img {
-    width: 70px;
-    height: 70px;
+    width: 64px;
+    height: 64px;
     border-radius: 50%;
     object-fit: cover;
-    margin-bottom: 1rem;
+    margin-bottom: 0.8rem;
   }
 
   .testimonial-card h3 {

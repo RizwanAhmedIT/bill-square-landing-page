@@ -1,5 +1,5 @@
-<section class="contact">
-  <div class="contact-container">
+<section class="contact section">
+  <div class="container contact-container">
 
     <div class="contact-info">
       <h2>Contact Us</h2>
@@ -50,7 +50,7 @@
 
         <textarea placeholder="How can we help?" rows="4" required></textarea>
 
-        <button type="submit">Submit</button>
+        <button type="submit" class="btn btn-primary">Submit</button>
 
         <p class="terms">
           By contacting us, you agree to our <a>Terms of Service</a> and <a>Privacy Policy</a>.
@@ -62,18 +62,14 @@
 </section>
 
 <style>
-  .contact {
-    display: flex;
-    justify-content: center;
-    padding: 4rem 2rem;
-    font-family: system-ui, sans-serif;
-  }
+  .contact { display: block; }
 
   .contact-container {
     max-width: 1200px;
     width: 100%;
     display: flex;
     gap: 2rem;
+    align-items: flex-start;
   }
 
   .contact-info {
@@ -118,10 +114,10 @@
   .contact-form {
     flex: 1;
     background: var(--card-bg);
-    padding: 1rem;
-    border-radius: 20px;
+    padding: 1.25rem;
+    border-radius: 14px;
     box-shadow: var(--shadow);
-    border: 1px solid #0f172a;
+    border: 1px solid var(--border);
     backdrop-filter: blur(8px);
     display: flex;
     flex-direction: column;
@@ -178,19 +174,9 @@
     max-width: 150px; 
   }
 
-  button {
-    padding: 0.8rem;
-    border-radius: 12px;
-    border: none;
-    background: var(--highlight);
-    color: white;
-    cursor: pointer;
-    transition: transform 0.25s;
-  }
+  button { transition: transform 0.18s ease; }
 
-  button:hover {
-    transform: translateY(-2px);
-  }
+  button:hover { transform: translateY(-2px); }
 
   .terms {
     font-size: 0.8rem;

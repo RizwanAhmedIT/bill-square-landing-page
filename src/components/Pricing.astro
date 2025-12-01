@@ -1,7 +1,7 @@
-<section class="pricing">
-  <div class="pricing-container">
+<section class="pricing section">
+  <div class="container pricing-container">
     <h2>Pricing</h2>
-    <p class="subtitle">A new and better way to acquire, engage and support customers</p>
+    <p class="subtitle subtle">A new and better way to acquire, engage and support customers</p>
 
     <div class="pricing-grid">
       
@@ -21,7 +21,7 @@
           <li>✔ AI Processing</li>
         </ul>
 
-        <button class="select-btn">Choose</button>
+        <button class="btn btn-ghost">Choose</button>
       </div>
 
     
@@ -41,7 +41,7 @@
           <li>✔ AI Processing</li>
         </ul>
 
-        <button class="select-btn">Choose</button>
+        <button class="btn btn-primary">Choose</button>
       </div>
 
     </div>
@@ -49,12 +49,7 @@
 </section>
 
 <style>
-  .pricing {
-    display: flex;
-    justify-content: center;
-    padding: 4rem 2rem;
-    font-family: system-ui, sans-serif;
-  }
+  .pricing { display: block; }
 
   .pricing-container {
     width: 100%;
@@ -146,16 +141,7 @@
     padding: 0.3rem 0;
   }
 
-  .select-btn {
-    width: 100%;
-    padding: 0.75rem 0;
-    border: none;
-    border-radius: 12px;
-    cursor: pointer;
-    font-size: 0.95rem;
-    font-weight: 500;
-    transition: background 0.3s ease;
-  }
+  .select-btn { display: none; }
 
   /* Light Theme */
   :global(.light-theme) {

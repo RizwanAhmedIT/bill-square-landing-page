@@ -1,9 +1,8 @@
-<section class="features">
-  <div class="features-container">
+<section class="features section">
+  <div class="container features-container">
     <div class="features-header">
       <h2>What we offer</h2>
-      <p>Advanced solutions for billing & secure transactions.</p>
-      <br><br>
+      <p class="subtle">Advanced solutions for billing & secure transactions.</p>
     </div>
 
     <div class="features-grid">
@@ -78,29 +77,20 @@
 </section>
 
 <style>
-  .features {
-    padding: 4rem 2rem;
-    display: flex;
-    justify-content: center;
-  }
+  .features { display: block; }
 
   .features-container {
-    max-width: 1200px;
     width: 100%;
     text-align: center;
   }
 
   .features-header h2 {
-    font-size: 3rem;
-    font-weight: 600;
+    font-size: 2.4rem;
+    font-weight: 700;
     margin-bottom: 0.5rem;
-    font-family: system-ui, sans-serif;
   }
 
-  .features-header p {
-    margin-bottom: 2rem;
-    opacity: 0.8;
-  }
+  .features-header p { margin-bottom: 1.5rem; }
 
   .features-grid {
     display: grid;
@@ -111,10 +101,9 @@
   .feature-card {
     position: relative;
     overflow: hidden;
-    padding: 2rem;
-    border-radius: 20px;
-    transition: transform 0.3s ease, box-shadow 0.2s ease;
-    font-family: system-ui, sans-serif;
+    padding: 1.5rem;
+    border-radius: 14px;
+    transition: transform 0.22s ease, box-shadow 0.18s ease;
     text-align: left;
   }
 
@@ -134,9 +123,7 @@
   }
 
   
-  .feature-card:hover {
-    transform: scale(1.05);
-  }
+  .feature-card:hover { transform: translateY(-8px); box-shadow: var(--shadow); }
 
   .feature-card:hover::after {
     transform: scale(1.3);
